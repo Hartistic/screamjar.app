@@ -483,37 +483,93 @@ img {
   filter: blur(12px);
 }
 
-.orb-preview.nova {
-  background: radial-gradient(circle at 40% 40%, #86efac, #166534);
-  box-shadow: 0 0 24px rgba(134, 239, 172, 0.4);
-}
-.orb-preview.nebula {
-  background: radial-gradient(circle at 40% 40%, #a78bfa, #2e1065);
-  box-shadow: 0 0 24px rgba(167, 139, 250, 0.4);
-}
-.orb-preview.ember {
-  background: radial-gradient(circle at 40% 40%, #fdba74, #9a3412);
-  box-shadow: 0 0 24px rgba(253, 186, 116, 0.4);
-}
-.orb-preview.tempest {
-  background: radial-gradient(circle at 40% 40%, #818cf8, #1e1b4b);
-  box-shadow: 0 0 24px rgba(129, 140, 248, 0.3);
-}
-.orb-preview.disco {
-  background: radial-gradient(circle at 30% 30%, #e2e8f0, #475569);
-  box-shadow: 0 0 24px rgba(226, 232, 240, 0.3);
-}
-.orb-preview.plasma {
-  background: radial-gradient(circle at 40% 40%, #f0abfc, #701a75);
-  box-shadow: 0 0 24px rgba(240, 171, 252, 0.4);
-}
-.orb-preview.vortex {
-  background: radial-gradient(circle at 40% 40%, #fbbf24, #78350f);
-  box-shadow: 0 0 24px rgba(251, 191, 36, 0.4);
-}
+/* Signature hues match JarOrbStyle.signatureHue in the app.
+   Each orb has a distinct visual character beyond just color. */
+
+/* Classic (hue ~0.5, teal) — clean solid sphere, the "default" */
 .orb-preview.classic {
-  background: radial-gradient(circle at 40% 40%, #67e8f9, #155e75);
-  box-shadow: 0 0 24px rgba(103, 232, 249, 0.4);
+  background:
+    radial-gradient(circle at 35% 30%, rgba(255,255,255,0.7) 0%, transparent 25%),
+    radial-gradient(circle at 50% 50%, #5eead4, #0d9488 50%, #134e4a 100%);
+  box-shadow: 0 0 20px rgba(94, 234, 212, 0.4);
+}
+
+/* Nova (hue 0.45, green-cyan) — starburst cross visible through the sphere */
+.orb-preview.nova {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,0.9) 0%, transparent 15%),
+    conic-gradient(from 0deg at 50% 50%,
+      transparent 0deg, #34d399 20deg, transparent 40deg,
+      transparent 90deg, #34d399 110deg, transparent 130deg,
+      transparent 180deg, #34d399 200deg, transparent 220deg,
+      transparent 270deg, #34d399 290deg, transparent 310deg),
+    radial-gradient(circle at 50% 50%, #059669 0%, #064e3b 100%);
+  box-shadow: 0 0 28px rgba(52, 211, 153, 0.5);
+}
+
+/* Nebula (hue 0.72, deep violet) — cloudy nebula interior */
+.orb-preview.nebula {
+  background:
+    radial-gradient(ellipse at 30% 60%, rgba(139, 92, 246, 0.6) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 30%, rgba(59, 130, 246, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, #312e81 0%, #0f0a2e 100%);
+  box-shadow: 0 0 24px rgba(99, 72, 186, 0.4);
+}
+
+/* Ember (hue 0.05, fire) — volcanic with hot core */
+.orb-preview.ember {
+  background:
+    radial-gradient(circle at 50% 55%, #fef08a 0%, #f97316 20%, #dc2626 45%, #450a0a 85%),
+    radial-gradient(circle at 50% 50%, #7c2d12 0%, #1c0a00 100%);
+  box-shadow: 0 0 28px rgba(249, 115, 22, 0.5);
+}
+
+/* Tempest (hue 0.62, indigo) — dark storm with lightning flash */
+.orb-preview.tempest {
+  background:
+    linear-gradient(160deg, rgba(165, 180, 252, 0.4) 0%, transparent 30%),
+    radial-gradient(circle at 40% 45%, rgba(129, 140, 248, 0.3) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, #1e1b4b 0%, #0a0820 100%);
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Disco Ball (hue 0.55, chrome) — reflective metallic with facets */
+.orb-preview.disco {
+  background:
+    repeating-conic-gradient(from 0deg at 50% 50%,
+      rgba(255,255,255,0.12) 0deg 15deg, transparent 15deg 30deg),
+    radial-gradient(circle at 30% 25%, rgba(255,255,255,0.8) 0%, transparent 20%),
+    radial-gradient(circle at 50% 50%, #cbd5e1 0%, #64748b 40%, #334155 100%);
+  box-shadow: 0 0 20px rgba(203, 213, 225, 0.35);
+}
+
+/* Plasma (hue 0.85, pink-magenta) — tendrils radiating from core */
+.orb-preview.plasma {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,0.85) 0%, transparent 12%),
+    conic-gradient(from 30deg at 50% 50%,
+      transparent 0deg, #e879f9 15deg, transparent 35deg,
+      transparent 50deg, #d946ef 65deg, transparent 85deg,
+      transparent 110deg, #e879f9 125deg, transparent 145deg,
+      transparent 170deg, #d946ef 185deg, transparent 205deg,
+      transparent 230deg, #e879f9 245deg, transparent 265deg,
+      transparent 300deg, #d946ef 315deg, transparent 335deg),
+    radial-gradient(circle at 50% 50%, #86198f 0%, #3b0764 100%);
+  box-shadow: 0 0 28px rgba(217, 70, 239, 0.45);
+}
+
+/* Vortex (hue 0.12, warm gold) — rainbow spiral inward */
+.orb-preview.vortex {
+  background:
+    conic-gradient(from 0deg at 50% 50%,
+      #f59e0b, #ef4444, #ec4899, #8b5cf6, #3b82f6, #06b6d4, #22c55e, #f59e0b),
+    radial-gradient(circle at 50% 50%, #78350f 0%, #1c0a00 100%);
+  box-shadow: 0 0 24px rgba(245, 158, 11, 0.4);
+  animation: vortex-spin 8s linear infinite;
+}
+
+@keyframes vortex-spin {
+  to { filter: hue-rotate(360deg); }
 }
 
 .orb-card h4 {
