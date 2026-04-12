@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Scream Jar</title>
+  <meta name="description" content="Scream Jar privacy policy. Your screams stay on your device.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AB%99%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <nav class="nav scrolled">
+    <div class="container nav-inner">
+      <a href="/" class="nav-logo">
+        <div class="nav-logo-orb"></div>
+        Scream Jar
+      </a>
+      <button class="nav-mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="/#features">Features</a></li>
+        <li><a href="/#styles">Orb Styles</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="legal-page container">
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">Last updated: April 12, 2026</p>
+
+    <p>Your screams stay on your device. No analytics, no tracking, no advertising SDKs.</p>
+
+    <h2>Overview</h2>
+    <p>Scream Jar ("the App") is an entertainment app developed by Joshua Hart / Hartistic LLC. This privacy policy explains how the App handles your information. Scream Jar is designed with privacy as a core principle — all audio processing happens on your device.</p>
+
+    <h2>Data Storage</h2>
+    <p>All audio recordings you create (screams) are stored locally on your device in the app's sandboxed Documents directory as AAC-LC encoded .m4a files. This audio data never leaves your device unless you explicitly choose to share a jar via the system Share Sheet.</p>
+    <p>Jar metadata (capacity, lid color, scream names) is stored via SwiftData and may sync across your devices via your <strong>private iCloud database</strong> (CloudKit). This data is encrypted in transit and at rest by Apple and is accessible only to your Apple ID. No other users, developers, or third parties can access this data.</p>
+
+    <h2>Data Collection</h2>
+    <p>Scream Jar does <strong>not</strong> collect personal information. Specifically:</p>
+    <ul>
+      <li>No account or sign-up is required</li>
+      <li>No analytics, tracking, or advertising SDKs are included</li>
+      <li>No cookies or similar tracking technologies are used</li>
+      <li>No data is sold or shared with third parties</li>
+      <li>No audio content is transmitted to any server</li>
+    </ul>
+
+    <h2>Device Permissions</h2>
+    <p>Scream Jar requests the following device permissions:</p>
+    <ul>
+      <li><strong>Microphone:</strong> Required to record screams. Audio is captured via AVAudioEngine, processed entirely on-device (spectral analysis for orb color mapping), and stored locally. The mic is only active while you are actively recording in the Add Scream sheet. The app does not record in the background.</li>
+      <li><strong>Motion &amp; Fitness:</strong> Used to detect when you shake the device (to rattle the orbs in the jar) and to apply real gravity to the physics simulation. Motion data is processed in real-time and is never stored or transmitted.</li>
+    </ul>
+
+    <h2>Network Requests</h2>
+    <p>The App makes the following types of network requests:</p>
+    <ul>
+      <li><strong>iCloud sync (CloudKit):</strong> Jar metadata (capacity, lid color, creation date) syncs via your private iCloud database so your purchased capacity survives a delete and reinstall. No audio content is synced. Apple's CloudKit infrastructure handles encryption and access control.</li>
+      <li><strong>StoreKit (App Store):</strong> In-app purchase transactions are processed entirely through Apple's App Store. The developer does not collect, store, or have access to your payment information.</li>
+    </ul>
+
+    <h2>In-App Purchases</h2>
+    <p>Scream Jar offers consumable in-app purchases (capacity expansions at $0.99 and additional jars at $0.99) processed entirely through Apple's App Store. We do not collect, store, or have access to your payment information. All purchase transactions are handled by Apple and are subject to Apple's Privacy Policy. Your purchase status is persisted via CloudKit-backed SwiftData so it survives reinstallation.</p>
+
+    <h2>Sharing</h2>
+    <p>When you share a jar, the App packages your scream audio files into a .screamjar archive (a ZIP file) and presents the system Share Sheet. Sharing is <strong>always opt-in</strong> and <strong>always via the system Share Sheet</strong>. The App does not transmit, upload, or store shared files on any server. Once shared, the file is under the recipient's control.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Scream Jar is intended for users of all ages. The App does not knowingly collect information from children under the age of 13. Because the App collects no personal information, it is compliant with the Children's Online Privacy Protection Act (COPPA) and similar laws.</p>
+
+    <h2>California Privacy Rights (CCPA/CPRA)</h2>
+    <p>If you are a California resident:</p>
+    <ul>
+      <li>We do not collect personal information as defined under the CCPA/CPRA.</li>
+      <li>We do not sell or share personal information to third parties.</li>
+      <li>We do not use or disclose sensitive personal information.</li>
+      <li>You may delete all your data at any time by clearing all screams from your jar or uninstalling the App.</li>
+      <li>For questions about your California privacy rights, contact us at <a href="mailto:support@screamjar.app">support@screamjar.app</a>.</li>
+    </ul>
+
+    <h2>Other State Privacy Laws</h2>
+    <p>Various U.S. states (including Virginia, Colorado, Connecticut, Utah, and others) have enacted consumer privacy laws. Because Scream Jar does not collect, process, sell, or share personal data, the App is designed to comply with these laws. For questions, contact us at the address below.</p>
+
+    <h2>International Users (GDPR)</h2>
+    <p>If you are located in the EEA, UK, or Switzerland, the GDPR may apply. Because Scream Jar does not collect or process personal data on any server, no data is transferred across borders. All processing occurs locally on your device. Jar metadata synced via iCloud is handled by Apple under their own GDPR compliance framework. For questions, contact us at the address below.</p>
+
+    <h2>Data Retention</h2>
+    <p>Your scream audio files and jar metadata are stored locally on your device (and optionally synced via iCloud) until you delete them by clearing your jar, deleting individual screams, or uninstalling the App. No personal data is retained on any server controlled by the developer.</p>
+
+    <h2>Security</h2>
+    <p>Because Scream Jar does not collect or transmit personal data to any developer-controlled server, there is no risk of server-side data breach. All data remains on your device and is protected by your device's built-in security features (passcode, Face ID, Touch ID, device encryption). iCloud data is encrypted by Apple in transit and at rest.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If this privacy policy is updated, the changes will be reflected both in-app and on this page with a revised "last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, contact us at <a href="mailto:support@screamjar.app">support@screamjar.app</a>.</p>
+
+    <p>&copy; 2026 Joshua Hart / Hartistic LLC</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-orb"></div>
+        Scream Jar
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:support@screamjar.app">Support</a>
+      </div>
+      <div class="footer-copy">&copy; 2026 Joshua Hart / Hartistic LLC. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>

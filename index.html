@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scream Jar — Capture Your Screams</title>
+  <meta name="description" content="Record your screams as glowing orbs inside a virtual mason jar. Shake to rattle, play back, share with friends. Available on iOS.">
+  <meta property="og:title" content="Scream Jar">
+  <meta property="og:description" content="Capture your screams as glowing orbs in a virtual mason jar.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://screamjar.app">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AB%99%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ====== NAV ====== -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="nav-logo">
+        <div class="nav-logo-orb"></div>
+        Scream Jar
+      </a>
+      <button class="nav-mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Toggle menu">
+        &#9776;
+      </button>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#styles">Orb Styles</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content container">
+      <div class="hero-jar">
+        <div class="hero-jar-lid"></div>
+        <div class="hero-jar-neck"></div>
+        <div class="hero-jar-body">
+          <div class="hero-orb"></div>
+          <div class="hero-orb"></div>
+          <div class="hero-orb"></div>
+          <div class="hero-orb"></div>
+          <div class="hero-orb"></div>
+        </div>
+      </div>
+      <h1>Scream Jar</h1>
+      <p class="hero-tagline">Capture your screams as glowing orbs inside a virtual mason jar. Shake to rattle. Play them back. Share with friends.</p>
+      <a href="https://apps.apple.com/app/scream-jar/id000000000" class="hero-cta">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        Download on the App Store
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES ====== -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-label">Features</div>
+      <h2 class="section-title">Your screams, bottled.</h2>
+      <p class="section-subtitle">Every scream becomes a unique glowing orb trapped inside a physics-driven mason jar rendered in real-time Metal.</p>
+
+      <div class="features-grid">
+        <div class="feature-card animate-in">
+          <div class="feature-icon purple">&#127908;</div>
+          <h3>Record Screams</h3>
+          <p>Tap to record your scream. The app captures the audio and analyzes its pitch and intensity to create a unique orb.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-icon pink">&#10024;</div>
+          <h3>Custom Orb Styles</h3>
+          <p>Choose from 8 premium orb skins: Nova, Nebula, Ember, Tempest, Disco Ball, Plasma, Vortex, and the classic default.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-icon orange">&#128253;</div>
+          <h3>Shake to Rattle</h3>
+          <p>Physically shake your phone to rattle the orbs inside the jar. Real device motion drives the physics simulation.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-icon blue">&#127911;</div>
+          <h3>Play Back</h3>
+          <p>Tap any orb to hear the scream that created it. Scrub through the audio with a waveform visualizer.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-icon green">&#128232;</div>
+          <h3>Share Jars</h3>
+          <p>Package your jar as a .screamjar file and share it via AirDrop, iMessage, or any other method. Gift screams to friends.</p>
+        </div>
+
+        <div class="feature-card animate-in">
+          <div class="feature-icon cyan">&#127912;</div>
+          <h3>Real-Time Metal</h3>
+          <p>Raymarched refractive glass, volumetric bloom, physics-driven collisions. A real 3D mason jar, not a flat illustration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ORB STYLES ====== -->
+  <section class="orb-styles" id="styles">
+    <div class="container">
+      <div class="section-label">Orb Styles</div>
+      <h2 class="section-title">Eight ways to scream.</h2>
+      <p class="section-subtitle">Each style has a unique animation, color palette, and personality. Collect them all.</p>
+
+      <div class="orb-styles-grid">
+        <div class="orb-card">
+          <div class="orb-preview classic"></div>
+          <h4>Classic</h4>
+          <p>The original</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview nova"></div>
+          <h4>Nova</h4>
+          <p>Starburst</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview nebula"></div>
+          <h4>Nebula</h4>
+          <p>Deep space</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview ember"></div>
+          <h4>Ember</h4>
+          <p>Volcanic fire</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview tempest"></div>
+          <h4>Tempest</h4>
+          <p>Lightning storm</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview disco"></div>
+          <h4>Disco Ball</h4>
+          <p>Chrome mirror</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview plasma"></div>
+          <h4>Plasma</h4>
+          <p>Electric tendrils</p>
+        </div>
+        <div class="orb-card">
+          <div class="orb-preview vortex"></div>
+          <h4>Vortex</h4>
+          <p>Rainbow spiral</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA ====== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="section-label">Get Started</div>
+      <h2 class="section-title">Ready to fill your jar?</h2>
+      <p class="section-subtitle">Download Scream Jar for free. Your first jar and 12 orb slots are on us.</p>
+      <a href="https://apps.apple.com/app/scream-jar/id000000000" class="hero-cta">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        Download on the App Store
+      </a>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-orb"></div>
+        Scream Jar
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:support@screamjar.app">Support</a>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 Joshua Hart / Hartistic LLC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Nav scroll effect
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Animate cards on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.animationPlayState = 'running';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.animate-in').forEach(el => {
+      el.style.animationPlayState = 'paused';
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
